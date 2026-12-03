@@ -2,7 +2,15 @@
 
 基于赛元 SC92L7533、涂鸦 Wi-Fi MCU SDK 和 SC89601 充电芯片的宠物饮水机项目。
 
-**最新源码基线为 T13（2026-11-15）。** [T13 源码分支](https://github.com/ccc3311/pet-water-dispenser-firmware/tree/baseline/t13-20261115) · [基线说明](https://github.com/ccc3311/pet-water-dispenser-firmware/blob/baseline/t13-20261115/docs/T13_BASELINE_2026-11-15.md)
+## 版本入口
+
+| 版本 | 工程入口和来源 |
+| --- | --- |
+| T14 | 2026-11-18 恢复基线 `252592d`。[Keil 工程](https://github.com/ccc3311/pet-water-dispenser-firmware/blob/252592db19ed17442cb3873a691f13801f359b0a/TL2_T14/Keil_C/Project/TL2_6.uvproj) · [T14 恢复记录](https://github.com/ccc3311/pet-water-dispenser-firmware/blob/252592db19ed17442cb3873a691f13801f359b0a/docs/T14_BASELINE_2026-11-18.md) |
+| T13 | 2026-11-15 Wi-Fi 低功耗排查基线。[Keil 工程](https://github.com/ccc3311/pet-water-dispenser-firmware/blob/0c428c0f4db4ace5fe93cff6f7b900299abb3a4b/TL2_T13/Keil_C/Project/TL2_6.uvproj) · [T13 基线说明](https://github.com/ccc3311/pet-water-dispenser-firmware/blob/0c428c0f4db4ace5fe93cff6f7b900299abb3a4b/docs/T13_BASELINE_2026-11-15.md) |
+| T12 | 2026-10-21 桌面工程快照。[Keil 工程](TL2_T12/Keil_C/Project/TL2_6.uvproj) · [T12 快照状态](docs/CURRENT_STATUS.md) |
+
+T14 恢复版的 Keil C51 目标为 `TL2_6`，设备为 `SC92L7533`。同步实机版本时，以完整 Keil 工程和对应构建记录为准。按模块查阅实际参与编译的文件见 [T14 源码路径](docs/SOURCE_MAP.md#t14-实际编译路径)。
 
 ## T12 归档
 
@@ -23,7 +31,7 @@
 
 以上按当前源码检查记录；本次同步未修改固件逻辑或调试宏。
 
-## 目录与编译入口
+## T12 快照目录与编译入口
 
 | 路径 | 内容 |
 | --- | --- |
